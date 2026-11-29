@@ -1,0 +1,33 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #1d2733; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; }
+#app { width: 1280px; margin: 0 auto; }
+#toolbar {
+  height: 92px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 8px 14px;
+  background: linear-gradient(#3a4a5c, #2b3949);
+  color: #f2f5f8;
+  border-bottom: 3px solid #141c25;
+  flex-wrap: wrap;
+}
+.brand { display: flex; flex-direction: column; line-height: 1.05; }
+.brand-name { font-weight: 800; font-size: 19px; letter-spacing: 1px; color: #ffd75e; }
+.brand-sub { font-size: 11px; color: #b9c7d4; letter-spacing: 2px; text-transform: uppercase; }
+.tool-group { display: flex; align-items: center; gap: 5px; }
+.group-label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: #93a7ba; margin-right: 2px; }
+#toolbar button {
+  background: #4b6076;
+  color: #eef3f7;
+  border: 1px solid #637b95;
+  border-bottom: 3px solid #22303f;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+  cursor: pointer;
+}
+#toolbar button:hover { background: #5a728c; }
+#toolbar button.active { background: #e8a33d; border-color: #f5c168; color: #241a05; font-weight: 700; }
+.hint { width: 100%; font-size: 11.5px; color: #a9bccf; }
+canvas#game { display: block; background: #87b5d9; }

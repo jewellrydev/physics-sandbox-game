@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cratefall Workshop — Physics Sandbox</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+  <header id="toolbar">
+    <div class="brand">
+      <span class="brand-name">CRATEFALL WORKSHOP</span>
+      <span class="brand-sub">a physics sandbox</span>
+    </div>
+    <div class="tool-group" id="tools">
+      <span class="group-label">Build</span>
+      <button data-tool="crate" class="tool active">Crate</button>
+      <button data-tool="ball" class="tool">Ball</button>
+      <button data-tool="plank" class="tool">Plank</button>
+      <button data-tool="beam" class="tool">Beam</button>
+      <button data-tool="stone" class="tool">Stone</button>
+      <button data-tool="wheel" class="tool">Wheel</button>
+    </div>
+    <div class="tool-group" id="scenes">
+      <span class="group-label">Scenes</span>
+      <button data-scene="tower">Tower</button>
+      <button data-scene="pyramid">Pyramid</button>
+      <button data-scene="car">Car</button>
+      <button data-scene="ramp">Ramp</button>
+    </div>
+    <div class="tool-group" id="actions">
+      <span class="group-label">Play</span>
+      <button data-action="rain">Ball rain</button>
+      <button data-action="boom">Explode</button>
+      <button data-action="pause">Pause</button>
+      <button data-action="clear">Clear</button>
+    </div>
+    <div class="hint">Click to place &middot; drag pieces to throw them &middot; keys 1-6 tools &middot; Space pause &middot; X explode &middot; R rain</div>
+  </header>
+  <canvas id="game" width="1280" height="628"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
